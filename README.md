@@ -1,11 +1,3 @@
-
-<#
-IT Support Health-Check Toolkit
-Author: Suhani Sanam K
-Collects system, disk, network, service and event-log details.
-Saves an HTML report in the reports folder.
-#>
-
 # ---------- Initial setup ----------
 
 $ComputerName = $env:COMPUTERNAME
